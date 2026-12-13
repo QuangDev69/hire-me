@@ -15,7 +15,7 @@ const stats = [
     text: "certificate",
   },
   {
-    num: 24,
+    num: 25,
     text: "years old",
   },
 ];
